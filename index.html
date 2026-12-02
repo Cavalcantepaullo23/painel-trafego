@@ -347,7 +347,7 @@ footer { font-size: 13px; color: var(--muted); padding: 0 0 40px; }
       }).join("") + "</div>" + dayTable(d) + "</section>";
 
     h += '<section class="block split"><div><h3>O que os números dizem</h3><p class="sub">Leitura do período.</p><ol class="reading">' +
-      d.leitura.map(function (l) { return "<li>" + esc(l).replace(/R\$ /g, "R$&nbsp;") + "</li>"; }).join("") + "</ol></div>" +
+      d.leitura.map(function (l) { return "<li>" + esc(l).replace(/R\$ /g, function () { return "R$&nbsp;"; }) + "</li>"; }).join("") + "</ol></div>" +
       '<div><h3>Campanhas</h3><p class="sub">Resultado e custo de cada campanha no período.</p>' + campaignTable(d) + "</div></section>";
 
     h += '<section class="block"><h3>Criativos</h3><p class="sub">Os anúncios que mais funcionaram e os que gastaram sem retorno.</p><div class="creatives">' +
