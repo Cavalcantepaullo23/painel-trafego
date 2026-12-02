@@ -13,7 +13,7 @@ window.PAINEL.push({
   noAr: {
     orcamentoDia: 32,
     campanhas: [
-      { nome: "Virada Segura", detalhe: "cadastro · R$ 26/dia · desde 01/12 · 7 anúncios" },
+      { nome: "Virada Segura", detalhe: "cadastro · R$ 26/dia · semana 1 (01 a 06/12) com 9 anúncios · semana 2 programada para 07/12" },
       { nome: "Perfil do Instagram", detalhe: "visitas ao perfil · R$ 6/dia" }
     ]
   },
@@ -59,12 +59,13 @@ window.PAINEL.push({
     "A Black November trouxe 45 cadastros com R$ 721, a R$ 16 cada. Quase 8 em cada 10 vieram de dois criativos: a paródia do carro de som e a planilha como vilã.",
     "A Virada Segura entrou no ar em 01/12. Em 2 dias gastou R$ 25, teve 6 cliques e ainda nenhum cadastro. É cedo para julgar.",
     "Em 02/12 entraram na Virada 5 anúncios novos, feitos com os criativos que mais trouxeram cadastro na Black November. Saíram 3 dos anúncios originais. A verba continua R$ 26/dia e o resultado será lido por perfil: dono, gestor e os dois.",
+    "Dezembro roda em uma fase por semana, sempre R$ 26/dia, sem sobrepor: Retrospectiva (01 a 06/12, 9 anúncios), Presente de Natal (07 a 13/12, 9 anúncios já programados), Natal (14 a 23/12) e Ano Novo (26 a 31/12). Em 24 e 25/12 não há anúncio. Quem for muito bem numa semana pode seguir na próxima; a leitura é diária.",
     "O Perfil do Instagram segue barato: R$ 0,49 por visita. As histórias de donos de pequenos negócios (Rosa, Salão da Carla) são as mais eficientes.",
     "O orçamento diário total não sobe. Para dar mais verba a uma campanha, tiramos de outra."
   ],
 
   campanhas: [
-    { nome: "Virada Segura", objetivo: "Cadastro", status: "ativa", quando: "desde 01/12 · R$ 26/dia", gasto: 24.92, resultado: "0 cadastros", custo: null, alcance: 1575, freq: 1.10 },
+    { nome: "Virada Segura", objetivo: "Cadastro", status: "ativa", quando: "desde 01/12 · R$ 26/dia · uma fase por semana", gasto: 24.92, resultado: "0 cadastros", custo: null, alcance: 1575, freq: 1.10 },
     { nome: "Perfil do Instagram", objetivo: "Visita ao perfil", status: "ativa", quando: "contínua · R$ 6/dia", gasto: 93.78, resultado: "193 visitas", custo: 0.49, alcance: 4832, freq: 1.23 },
     { nome: "Black November", objetivo: "Cadastro", status: "encerrada", quando: "17/11 a 30/11", gasto: 489.55, resultado: "29 cadastros", custo: 16.88, alcance: 34921, freq: 1.21 },
     { nome: "Black November Gestor", objetivo: "Cadastro", status: "encerrada", quando: "21/11 a 01/12", gasto: 231.06, resultado: "16 cadastros", custo: 14.44, alcance: 7163, freq: 1.43 },
