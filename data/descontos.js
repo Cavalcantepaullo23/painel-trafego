@@ -1,10 +1,107 @@
-// Descontos VIP JJ (achadinhos): a preencher pela sessão de tráfego do Descontos.
-// Copie o formato de data/segura.js e troque "pendente: true" pelos dados.
+// Descontos VIP JJ (achadinhos): dados do Meta Ads Manager (conta 607091998670247), atualizados à mão.
+// Para atualizar: troque os números, a data em "atualizado" e os dias novos em "dias".
 window.PAINEL = window.PAINEL || [];
 window.PAINEL.push({
   id: "descontos",
   nome: "Descontos VIP JJ",
   cor: "#E0457B",
-  pendente: true,
-  descricao: "Grupos de achadinhos no WhatsApp. Dados de tráfego entram em breve."
+  descricao: "Grupos de achadinhos no WhatsApp. Meta do tráfego: gente nova entrando nos grupos.",
+  atualizado: "03/12/2026, dia ainda em andamento",
+  periodo: "23/11 a 03/12/2026",
+
+  noAr: {
+    orcamentoDia: 30,
+    campanhas: [
+      { nome: "Site toque no grupo", detalhe: "lead no site · R$ 20/dia · carrossel de achadinhos desde 03/12" },
+      { nome: "Quiz no site", detalhe: "contato de WhatsApp · R$ 10/dia · no ar desde 03/12" }
+    ]
+  },
+
+  kpis: [
+    { rotulo: "Investido no período", valor: "R$ 191", nota: "23/11 a 03/12" },
+    { rotulo: "Cliques pro grupo", valor: "362", nota: "R$ 0,21 por clique · até 30/11" },
+    { rotulo: "Leads e contatos", valor: "27", nota: "R$ 2,33 cada · desde 30/11" },
+    { rotulo: "No ar hoje", valor: "R$ 30/dia", nota: "2 campanhas ativas" }
+  ],
+
+  // Séries do gráfico de investimento diário (ordem fixa de cores, máximo 4).
+  series: [
+    { id: "grupo", nome: "Clique pro grupo" },
+    { id: "perfil", nome: "Perfil e Direct do Instagram" },
+    { id: "site", nome: "Site toque no grupo" },
+    { id: "contato", nome: "Captura de WhatsApp" }
+  ],
+  dias: [
+    { d: "23/11", gasto: { grupo: 2.56, perfil: 2.97 }, cliques: 39, visitas: 15, leads: 0 },
+    { d: "24/11", gasto: { grupo: 3.77, perfil: 5.88 }, cliques: 13, visitas: 31, leads: 0 },
+    { d: "25/11", gasto: { grupo: 7.27, perfil: 6.84 }, cliques: 25, visitas: 0, leads: 0 },
+    { d: "26/11", gasto: { grupo: 13.60, perfil: 2.21 }, cliques: 28, visitas: 11, leads: 0 },
+    { d: "27/11", gasto: { grupo: 2.73 }, cliques: 5, visitas: 0, leads: 0 },
+    { d: "28/11", gasto: { grupo: 5.08, perfil: 16.16 }, cliques: 28, visitas: 56, leads: 0 },
+    { d: "29/11", gasto: { grupo: 12.21, perfil: 7.61 }, cliques: 72, visitas: 35, leads: 0 },
+    { d: "30/11", gasto: { grupo: 27.58, perfil: 6.12, site: 1.12 }, cliques: 152, visitas: 27, leads: 0 },
+    { d: "01/12", gasto: { perfil: 0.74, site: 32.17 }, cliques: 0, visitas: 1, leads: 14 },
+    { d: "02/12", gasto: { site: 20.37, contato: 8.04 }, cliques: 0, visitas: 0, leads: 13 },
+    { d: "03/12", gasto: { site: 0.94, contato: 5.03 }, cliques: 0, visitas: 0, leads: 0, parcial: true }
+  ],
+  resultados: [
+    { campo: "cliques", rotulo: "Cliques pro grupo por dia" },
+    { campo: "visitas", rotulo: "Visitas ao perfil por dia" },
+    { campo: "leads", rotulo: "Leads e contatos por dia" }
+  ],
+
+  leitura: [
+    "De 23 a 30/11 o tráfego buscava clique no link e visita ao perfil. Saiu barato: 362 cliques pro grupo a R$ 0,21 e 176 visitas ao perfil a R$ 0,24.",
+    "Clique barato não encheu o grupo. Os dois grupos tinham 448 pessoas em 23/11 e 440 em 01/12 (179 no Grupo 1, 261 no Grupo 2). Quem saiu compensou quem entrou.",
+    "Em 30/11 a meta mudou para lead: a pessoa precisa tocar no botão do grupo no site. Vieram 24 leads a R$ 2,28. Mesmo assim, os leads de 01/12 não viraram membro, porque depois do toque o WhatsApp abre dentro do Instagram e pede mais dois toques.",
+    "Por isso, desde 02/12 o teste é pegar o WhatsApp do interessado. O formulário da Meta trouxe 3 contatos a R$ 2,77 e está pausado até liberar o acesso à Página. O quiz no site entrou no ar em 03/12.",
+    "Em 03/12 os vídeos antigos saíram do ar, porque pareciam comercial de TV. Ficaram só os carrosséis novos de achadinhos, com o tema trocado perto da data de cada post orgânico.",
+    "O orçamento total fica em R$ 30/dia: R$ 20 no site e R$ 10 no quiz. O número que vale é gente entrando no grupo, contada no próprio WhatsApp, porque o Ads Manager não enxerga isso."
+  ],
+
+  campanhas: [
+    { nome: "Site toque no grupo", objetivo: "Lead no site", status: "ativa", quando: "desde 30/11 · R$ 20/dia", gasto: 54.60, resultado: "24 leads", custo: 2.28, alcance: 1664, freq: 1.23 },
+    { nome: "Quiz no site", objetivo: "Contato de WhatsApp", status: "ativa", quando: "desde 03/12 · R$ 10/dia", gasto: 4.77, resultado: "0 contatos", custo: null, alcance: 236, freq: 1.02 },
+    { nome: "Formulário da Meta", objetivo: "Contato de WhatsApp", status: "pausada", quando: "02 e 03/12 · sem anúncio ativo", gasto: 8.30, resultado: "3 contatos", custo: 2.77, alcance: 279, freq: 1.05 },
+    { nome: "Perfil do Instagram", objetivo: "Visita ao perfil", status: "encerrada", quando: "25/11 a 01/12", gasto: 33.26, resultado: "130 visitas", custo: 0.26, alcance: 3533, freq: 1.07 },
+    { nome: "Clone do impulsionamento", objetivo: "Clique pro grupo", status: "encerrada", quando: "28 a 30/11", gasto: 28.99, resultado: "189 cliques", custo: 0.15, alcance: 4112, freq: 1.19 },
+    { nome: "Site clique no link", objetivo: "Clique pro site", status: "encerrada", quando: "30/11", gasto: 15.88, resultado: "63 cliques", custo: 0.25, alcance: 2365, freq: 1.05 },
+    { nome: "Grupo direto", objetivo: "Visita ao site", status: "encerrada", quando: "26 e 27/11", gasto: 15.40, resultado: "26 visitas", custo: 0.59, alcance: 766, freq: 1.04 },
+    { nome: "Grupo WhatsApp diário", objetivo: "Clique pro grupo", status: "encerrada", quando: "24 e 25/11", gasto: 8.49, resultado: "29 cliques", custo: 0.29, alcance: 1364, freq: 1.06 },
+    { nome: "POV academia", objetivo: "Visita ao perfil", status: "encerrada", quando: "23 a 25/11", gasto: 8.19, resultado: "46 visitas", custo: 0.18, alcance: 650, freq: 1.09 },
+    { nome: "Direct com ManyChat", objetivo: "Conversa no Direct", status: "encerrada", quando: "24 e 25/11", gasto: 7.08, resultado: "1 conversa", custo: 7.08, alcance: 194, freq: 1.06 },
+    { nome: "Achados VIP", objetivo: "Clique pro grupo", status: "encerrada", quando: "23 e 24/11", gasto: 5.11, resultado: "48 cliques", custo: 0.11, alcance: 990, freq: 1.16 },
+    { nome: "Link wa.me", objetivo: "Clique pro grupo", status: "encerrada", quando: "26/11", gasto: 0.93, resultado: "3 cliques", custo: 0.31, alcance: 220, freq: 1.03 }
+  ],
+
+  criativos: [
+    {
+      titulo: "Trouxeram lead ou contato",
+      tom: "bom",
+      itens: [
+        { nome: "Site toque no grupo", valor: "24 leads", nota: "R$ 2,28 cada" },
+        { nome: "Formulário da Meta", valor: "3 contatos", nota: "R$ 2,77 cada · pausado" }
+      ]
+    },
+    {
+      titulo: "Cliques e visitas mais baratos",
+      tom: "bom",
+      itens: [
+        { nome: "Achados VIP", valor: "48 cliques", nota: "R$ 0,11 cada" },
+        { nome: "Clone do impulsionamento", valor: "189 cliques", nota: "R$ 0,15 cada" },
+        { nome: "POV academia", valor: "46 visitas", nota: "R$ 0,18 cada" }
+      ]
+    },
+    {
+      titulo: "Saíram do ar",
+      tom: "ruim",
+      itens: [
+        { nome: "Cliques baratos pro grupo", valor: "R$ 75", nota: "362 cliques, grupo não cresceu" },
+        { nome: "Direct com ManyChat", valor: "R$ 7,08", nota: "1 conversa" },
+        { nome: "Vídeos antigos", valor: "trocados", nota: "pareciam comercial de TV" }
+      ]
+    }
+  ],
+
+  fonte: "Meta Ads Manager, conta 607091998670247 (Descontos VIP JJ). Lead = toque no botão do grupo no site (pixel, 7 dias após o clique). Membros dos grupos contados no WhatsApp."
 });
