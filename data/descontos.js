@@ -12,8 +12,9 @@ window.PAINEL.push({
   noAr: {
     orcamentoDia: 30,
     campanhas: [
-      { nome: "Site toque no grupo", detalhe: "lead no site · R$ 20/dia · carrossel de achadinhos desde 03/12" },
-      { nome: "Quiz no site", detalhe: "contato de WhatsApp · R$ 10/dia · no ar desde 03/12" }
+      { nome: "Site toque no grupo", detalhe: "lead no site · R$ 10/dia · carrossel de achadinhos desde 03/12" },
+      { nome: "Quiz no site", detalhe: "contato de WhatsApp · R$ 10/dia · no ar desde 03/12" },
+      { nome: "Formulário da Meta", detalhe: "contato de WhatsApp · R$ 10/dia · volta em 03/12 com carrossel" }
     ]
   },
 
@@ -21,7 +22,7 @@ window.PAINEL.push({
     { rotulo: "Investido no período", valor: "R$ 191", nota: "23/11 a 03/12" },
     { rotulo: "Cliques pro grupo", valor: "362", nota: "R$ 0,21 por clique · até 30/11" },
     { rotulo: "Leads e contatos", valor: "27", nota: "R$ 2,33 cada · desde 30/11" },
-    { rotulo: "No ar hoje", valor: "R$ 30/dia", nota: "2 campanhas ativas" }
+    { rotulo: "No ar hoje", valor: "R$ 30/dia", nota: "3 campanhas ativas" }
   ],
 
   // Séries do gráfico de investimento diário (ordem fixa de cores, máximo 4).
@@ -54,15 +55,15 @@ window.PAINEL.push({
     "De 23 a 30/11 o tráfego buscava clique no link e visita ao perfil. Saiu barato: 362 cliques pro grupo a R$ 0,21 e 176 visitas ao perfil a R$ 0,24.",
     "Clique barato não encheu o grupo. Os dois grupos tinham 448 pessoas em 23/11 e 440 em 01/12 (179 no Grupo 1, 261 no Grupo 2). Quem saiu compensou quem entrou.",
     "Em 30/11 a meta mudou para lead: a pessoa precisa tocar no botão do grupo no site. Vieram 24 leads a R$ 2,28. Mesmo assim, os leads de 01/12 não viraram membro, porque depois do toque o WhatsApp abre dentro do Instagram e pede mais dois toques.",
-    "Por isso, desde 02/12 o teste é pegar o WhatsApp do interessado. O formulário da Meta trouxe 3 contatos a R$ 2,77 e está pausado até liberar o acesso à Página. O quiz no site entrou no ar em 03/12.",
+    "Por isso, desde 02/12 o teste é pegar o WhatsApp do interessado. O formulário da Meta trouxe 3 contatos a R$ 2,77. Ficou parado por falta de acesso à Página e voltou em 03/12 pela Página Forja Studio, com o carrossel. O quiz no site entrou no ar em 03/12.",
     "Em 03/12 os vídeos antigos saíram do ar, porque pareciam comercial de TV. Ficaram só os carrosséis novos de achadinhos, com o tema trocado perto da data de cada post orgânico.",
-    "O orçamento total fica em R$ 30/dia: R$ 20 no site e R$ 10 no quiz. O número que vale é gente entrando no grupo, contada no próprio WhatsApp, porque o Ads Manager não enxerga isso."
+    "O orçamento total fica em R$ 30/dia: R$ 10 no site, R$ 10 no quiz e R$ 10 no formulário da Meta. O número que vale é gente entrando no grupo, contada no próprio WhatsApp, porque o Ads Manager não enxerga isso."
   ],
 
   campanhas: [
-    { nome: "Site toque no grupo", objetivo: "Lead no site", status: "ativa", quando: "desde 30/11 · R$ 20/dia", gasto: 54.60, resultado: "24 leads", custo: 2.28, alcance: 1664, freq: 1.23 },
+    { nome: "Site toque no grupo", objetivo: "Lead no site", status: "ativa", quando: "desde 30/11 · R$ 10/dia", gasto: 54.60, resultado: "24 leads", custo: 2.28, alcance: 1664, freq: 1.23 },
     { nome: "Quiz no site", objetivo: "Contato de WhatsApp", status: "ativa", quando: "desde 03/12 · R$ 10/dia", gasto: 4.77, resultado: "0 contatos", custo: null, alcance: 236, freq: 1.02 },
-    { nome: "Formulário da Meta", objetivo: "Contato de WhatsApp", status: "pausada", quando: "02 e 03/12 · sem anúncio ativo", gasto: 8.30, resultado: "3 contatos", custo: 2.77, alcance: 279, freq: 1.05 },
+    { nome: "Formulário da Meta", objetivo: "Contato de WhatsApp", status: "ativa", quando: "desde 02/12 · R$ 10/dia · volta em 03/12", gasto: 8.30, resultado: "3 contatos", custo: 2.77, alcance: 279, freq: 1.05 },
     { nome: "Perfil do Instagram", objetivo: "Visita ao perfil", status: "encerrada", quando: "25/11 a 01/12", gasto: 33.26, resultado: "130 visitas", custo: 0.26, alcance: 3533, freq: 1.07 },
     { nome: "Clone do impulsionamento", objetivo: "Clique pro grupo", status: "encerrada", quando: "28 a 30/11", gasto: 28.99, resultado: "189 cliques", custo: 0.15, alcance: 4112, freq: 1.19 },
     { nome: "Site clique no link", objetivo: "Clique pro site", status: "encerrada", quando: "30/11", gasto: 15.88, resultado: "63 cliques", custo: 0.25, alcance: 2365, freq: 1.05 },
@@ -80,7 +81,7 @@ window.PAINEL.push({
       tom: "bom",
       itens: [
         { nome: "Site toque no grupo", valor: "24 leads", nota: "R$ 2,28 cada" },
-        { nome: "Formulário da Meta", valor: "3 contatos", nota: "R$ 2,77 cada · pausado" }
+        { nome: "Formulário da Meta", valor: "3 contatos", nota: "R$ 2,77 cada · de volta em 03/12" }
       ]
     },
     {
