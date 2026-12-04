@@ -10,11 +10,9 @@ window.PAINEL.push({
   periodo: "23/11 a 04/12/2026",
 
   noAr: {
-    orcamentoDia: 30,
+    orcamentoDia: 0,
     campanhas: [
-      { nome: "Site toque no grupo", detalhe: "lead no site · R$ 10/dia · carrossel de achadinhos desde 03/12" },
-      { nome: "Quiz no site", detalhe: "contato de WhatsApp · R$ 10/dia · no ar desde 03/12" },
-      { nome: "Formulário da Meta", detalhe: "contato de WhatsApp · R$ 10/dia · Página Forja Studio com carrossel desde 03/12" }
+      { nome: "Nenhuma campanha no ar", detalhe: "campanhas do grupo pausadas em 04/12 · próximo foco: levar gente pro Instagram" }
     ]
   },
 
@@ -22,7 +20,7 @@ window.PAINEL.push({
     { rotulo: "Investido no período", valor: "R$ 225", nota: "23/11 a 04/12" },
     { rotulo: "Cliques pro grupo", valor: "362", nota: "R$ 0,21 por clique · até 30/11" },
     { rotulo: "Leads e contatos", valor: "29", nota: "R$ 3,52 cada · desde 30/11" },
-    { rotulo: "No ar hoje", valor: "R$ 30/dia", nota: "3 campanhas ativas" }
+    { rotulo: "No ar hoje", valor: "R$ 0/dia", nota: "pausado em 04/12" }
   ],
 
   // Séries do gráfico de investimento diário (ordem fixa de cores, máximo 4).
@@ -58,13 +56,13 @@ window.PAINEL.push({
     "Em 30/11 a meta mudou para lead: a pessoa precisa tocar no botão do grupo no site. Vieram 24 leads a R$ 2,28. Mesmo assim, os leads de 01/12 não viraram membro, porque depois do toque o WhatsApp abre dentro do Instagram e pede mais dois toques.",
     "Por isso, desde 02/12 o teste é pegar o WhatsApp do interessado. O formulário da Meta trouxe 3 contatos a R$ 2,77. Ficou parado por falta de acesso à Página e voltou em 03/12 pela Página Forja Studio, com o carrossel: mais 2 contatos a R$ 4,33 no primeiro dia. O quiz no site entrou no ar em 03/12 e até 04/12 gastou R$ 16,60 sem nenhum contato. O site toque no grupo não trouxe lead em 03/12.",
     "Em 03/12 os vídeos antigos saíram do ar, porque pareciam comercial de TV. Ficaram só os carrosséis novos de achadinhos, com o tema trocado perto da data de cada post orgânico.",
-    "O orçamento total fica em R$ 30/dia: R$ 10 no site, R$ 10 no quiz e R$ 10 no formulário da Meta. O número que vale é gente entrando no grupo, contada no próprio WhatsApp, porque o Ads Manager não enxerga isso."
+    "Em 04/12 as campanhas que levavam gente pro grupo foram pausadas: o custo por contato subiu e o grupo não cresceu. O próximo foco é levar gente pro perfil do Instagram, que foi o resultado mais barato do período (R$ 0,26 por visita)."
   ],
 
   campanhas: [
-    { nome: "Site toque no grupo", objetivo: "Lead no site", status: "ativa", quando: "desde 30/11 · R$ 10/dia", gasto: 66.67, resultado: "24 leads", custo: 2.78, alcance: 1912, freq: 1.29 },
-    { nome: "Quiz no site", objetivo: "Contato de WhatsApp", status: "ativa", quando: "desde 03/12 · R$ 10/dia", gasto: 16.60, resultado: "0 contatos", custo: null, alcance: 716, freq: 1.10 },
-    { nome: "Formulário da Meta", objetivo: "Contato de WhatsApp", status: "ativa", quando: "desde 02/12 · R$ 10/dia · Página Forja Studio desde 03/12", gasto: 18.94, resultado: "5 contatos", custo: 3.79, alcance: 903, freq: 1.04 },
+    { nome: "Site toque no grupo", objetivo: "Lead no site", status: "encerrada", quando: "30/11 a 04/12", gasto: 66.67, resultado: "24 leads", custo: 2.78, alcance: 1912, freq: 1.29 },
+    { nome: "Quiz no site", objetivo: "Contato de WhatsApp", status: "encerrada", quando: "03 e 04/12", gasto: 16.60, resultado: "0 contatos", custo: null, alcance: 716, freq: 1.10 },
+    { nome: "Formulário da Meta", objetivo: "Contato de WhatsApp", status: "encerrada", quando: "02 a 04/12", gasto: 18.94, resultado: "5 contatos", custo: 3.79, alcance: 903, freq: 1.04 },
     { nome: "Perfil do Instagram", objetivo: "Visita ao perfil", status: "encerrada", quando: "25/11 a 01/12", gasto: 33.26, resultado: "130 visitas", custo: 0.26, alcance: 3533, freq: 1.07 },
     { nome: "Clone do impulsionamento", objetivo: "Clique pro grupo", status: "encerrada", quando: "28 a 30/11", gasto: 28.99, resultado: "189 cliques", custo: 0.15, alcance: 4112, freq: 1.19 },
     { nome: "Site clique no link", objetivo: "Clique pro site", status: "encerrada", quando: "30/11", gasto: 15.88, resultado: "63 cliques", custo: 0.25, alcance: 2365, freq: 1.05 },
