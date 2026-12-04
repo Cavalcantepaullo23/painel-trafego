@@ -10,9 +10,9 @@ window.PAINEL.push({
   periodo: "23/11 a 04/12/2026",
 
   noAr: {
-    orcamentoDia: 0,
+    orcamentoDia: 15,
     campanhas: [
-      { nome: "Nenhuma campanha no ar", detalhe: "campanhas do grupo pausadas em 04/12 · próximo foco: levar gente pro Instagram" }
+      { nome: "Perfil do Instagram: carrosséis", detalhe: "cliques pro perfil @descontosvipjj · R$ 15/dia · 10 carrosséis · desde 04/12 à noite" }
     ]
   },
 
@@ -20,7 +20,7 @@ window.PAINEL.push({
     { rotulo: "Investido no período", valor: "R$ 225", nota: "23/11 a 04/12" },
     { rotulo: "Cliques pro grupo", valor: "362", nota: "R$ 0,21 por clique · até 30/11" },
     { rotulo: "Leads e contatos", valor: "29", nota: "R$ 3,52 cada · desde 30/11" },
-    { rotulo: "No ar hoje", valor: "R$ 0/dia", nota: "pausado em 04/12" }
+    { rotulo: "No ar hoje", valor: "R$ 15/dia", nota: "perfil do Instagram, desde 04/12" }
   ],
 
   // Séries do gráfico de investimento diário (ordem fixa de cores, máximo 4).
@@ -56,10 +56,11 @@ window.PAINEL.push({
     "Em 30/11 a meta mudou para lead: a pessoa precisa tocar no botão do grupo no site. Vieram 24 leads a R$ 2,28. Mesmo assim, os leads de 01/12 não viraram membro, porque depois do toque o WhatsApp abre dentro do Instagram e pede mais dois toques.",
     "Por isso, desde 02/12 o teste é pegar o WhatsApp do interessado. O formulário da Meta trouxe 3 contatos a R$ 2,77. Ficou parado por falta de acesso à Página e voltou em 03/12 pela Página Forja Studio, com o carrossel: mais 2 contatos a R$ 4,33 no primeiro dia. O quiz no site entrou no ar em 03/12 e até 04/12 gastou R$ 16,60 sem nenhum contato. O site toque no grupo não trouxe lead em 03/12.",
     "Em 03/12 os vídeos antigos saíram do ar, porque pareciam comercial de TV. Ficaram só os carrosséis novos de achadinhos, com o tema trocado perto da data de cada post orgânico.",
-    "Em 04/12 as campanhas que levavam gente pro grupo foram pausadas: o custo por contato subiu e o grupo não cresceu. O próximo foco é levar gente pro perfil do Instagram, que foi o resultado mais barato do período (R$ 0,26 por visita)."
+    "Em 04/12 as campanhas que levavam gente pro grupo foram pausadas: o custo por contato subiu e o grupo não cresceu. O próximo foco é levar gente pro perfil do Instagram, que foi o resultado mais barato do período (R$ 0,26 por visita). A campanha nova entrou no ar na noite de 04/12, com R$ 15/dia e os 10 carrosséis de achadinhos. Ela leva para o perfil pelo link, porque o Instagram está ligado a outra Página do Facebook e a opção de visita ao perfil não fica disponível."
   ],
 
   campanhas: [
+    { nome: "Perfil do Instagram: carrosséis", objetivo: "Clique pro perfil", status: "ativa", quando: "desde 04/12 · R$ 15/dia", gasto: 0, resultado: "começando", custo: null, alcance: 0, freq: null },
     { nome: "Site toque no grupo", objetivo: "Lead no site", status: "encerrada", quando: "30/11 a 04/12", gasto: 66.67, resultado: "24 leads", custo: 2.78, alcance: 1912, freq: 1.29 },
     { nome: "Quiz no site", objetivo: "Contato de WhatsApp", status: "encerrada", quando: "03 e 04/12", gasto: 16.60, resultado: "0 contatos", custo: null, alcance: 716, freq: 1.10 },
     { nome: "Formulário da Meta", objetivo: "Contato de WhatsApp", status: "encerrada", quando: "02 a 04/12", gasto: 18.94, resultado: "5 contatos", custo: 3.79, alcance: 903, freq: 1.04 },
